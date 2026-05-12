@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        @page { size: A4; margin: 0; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; color: #1a202c; background-color: #f7fafc; }
+        .header { background: #232f3e; color: white; padding: 40px; text-align: center; border-bottom: 5px solid #ff9900; }
+        .header h1 { margin: 0; font-size: 26pt; }
+        .header p { margin: 10px 0 0; font-size: 12pt; color: #a0aec0; }
+        .container { padding: 30px; }
+        .month-card { background: white; border-radius: 10px; padding: 25px; margin-bottom: 25px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border-left: 6px solid #2b6cb0; }
+        .month-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #edf2f7; padding-bottom: 10px; margin-bottom: 15px; }
+        .month-num { font-size: 18pt; font-weight: bold; color: #2b6cb0; }
+        .focus-area { font-size: 14pt; font-weight: bold; color: #2d3748; }
+        .details { margin-bottom: 15px; font-size: 10.5pt; line-height: 1.6; }
+        .resource-section { background: #f1f5f9; padding: 15px; border-radius: 8px; }
+        .resource-title { font-weight: bold; margin-bottom: 8px; display: block; color: #4a5568; font-size: 10pt; }
+        .link-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        a { color: #3182ce; text-decoration: none; font-weight: 500; font-size: 10pt; }
+        a:hover { text-decoration: underline; color: #2c5282; }
+        .tag { background: #ebf8ff; color: #2b6cb0; padding: 2px 8px; border-radius: 4px; font-size: 9pt; margin-left: 10px; font-weight: normal; }
+        .milestone { background: #fffaf0; border: 1px solid #feebc8; padding: 10px; border-radius: 5px; margin-top: 10px; font-style: italic; font-size: 9.5pt; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Cloud Engineering Master Guide 2026</h1>
+        <p>A Comprehensive 12-Month Interactive Roadmap with Direct Links</p>
+    </div>
+
+    <div class="container">
+        <!-- MONTH 1-2 -->
+        <div class="month-card">
+            <div class="month-header">
+                <span class="month-num">Months 1-2</span>
+                <span class="focus-area">Linux & Networking Fundamentals</span>
+            </div>
+            <div class="details">
+                Mastering the OS of the cloud. Focus on Bash scripting, file systems, permissions, and SSH. 
+                Learn Networking: OSI Model, TCP/IP, DNS, and Subnetting (critical for VPCs).
+            </div>
+            <div class="resource-section">
+                <span class="resource-title">Clickable Learning Links:</span>
+                <div class="link-grid">
+                    <a href="https://linuxjourney.com/">➜ Linux Journey (Interactive)</a>
+                    <a href="https://pete.cloud/linux">➜ Pete's Cloud Linux Guide</a>
+                    <a href="https://www.youtube.com/playlist?list=PLIhvC56v6w8X_9pGbc_U9vXpE3pQ-t7A-">➜ NetworkChuck CCNA Course</a>
+                    <a href="https://overthewire.org/wargames/bandit/">➜ Bandit Linux Wargame</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- MONTH 3 -->
+        <div class="month-card">
+            <div class="month-header">
+                <span class="month-num">Month 3</span>
+                <span class="focus-area">Python & Git Automation</span>
+            </div>
+            <div class="details">
+                Don't learn "all" of Python. Focus on dictionaries, loops, and the <b>Boto3</b> library to control AWS. 
+                Learn Git workflow: branch, merge, and pull requests.
+            </div>
+            <div class="resource-section">
+                <span class="resource-title">Clickable Learning Links:</span>
+                <div class="link-grid">
+                    <a href="https://automatetheboringstuff.com/">➜ Automate Boring Stuff</a>
+                    <a href="https://github.com/jlevy/the-art-of-command-line">➜ The Art of Command Line</a>
+                    <a href="https://git-scm.com/book/en/v2">➜ Pro Git Book (Free)</a>
+                    <a href="https://realpython.com/python-boto3-aws/">➜ Python Boto3 Tutorial</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- MONTH 4-5 -->
+        <div class="month-card">
+            <div class="month-header">
+                <span class="month-num">Months 4-5</span>
+                <span class="focus-area">AWS Core & FinOps <span class="tag">Certification Prep</span></span>
+            </div>
+            <div class="details">
+                Deep dive into EC2, S3, RDS, IAM, and VPC. <b>New for 2026:</b> FinOps. Learn how to tag resources 
+                and use Cost Explorer to keep bills low.
+            </div>
+            <div class="resource-section">
+                <span class="resource-title">Clickable Learning Links:</span>
+                <div class="link-grid">
+                    <a href="https://learn.cantrill.io/">➜ Adrian Cantrill (Deep AWS)</a>
+                    <a href="https://explore.skillbuilder.aws/learn">➜ AWS Skill Builder (Official)</a>
+                    <a href="https://www.finops.org/introduction/what-is-finops/">➜ FinOps Fundamentals</a>
+                    <a href="https://aws.amazon.com/certification/certified-solutions-architect-associate/">➜ Exam Guide (SAA-C03)</a>
+                </div>
+            </div>
+            <div class="milestone">Goal: Schedule and pass your AWS SAA-C03 Exam at the end of Month 5.</div>
+        </div>
+
+        <!-- MONTH 6-7 -->
+        <div class="month-card">
+            <div class="month-header">
+                <span class="month-num">Months 6-7</span>
+                <span class="focus-area">Containers & Orchestration (K8s)</span>
+            </div>
+            <div class="details">
+                Learn Dockerizing applications. Then move to Kubernetes (EKS). Understand Pods, Services, Ingress, 
+                and how to manage a cluster at scale.
+            </div>
+            <div class="resource-section">
+                <span class="resource-title">Clickable Learning Links:</span>
+                <div class="link-grid">
+                    <a href="https://docker-curriculum.com/">➜ Docker Curriculum</a>
+                    <a href="https://kodekloud.com/p/kubernetes-for-the-absolute-beginners-it">➜ KodeKloud K8s Course</a>
+                    <a href="https://www.eksworkshop.com/">➜ Official AWS EKS Workshop</a>
+                    <a href="https://kubernetes.io/docs/tutorials/kubernetes-basics/">➜ K8s Basics Interactive</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- MONTH 8-9 -->
+        <div class="month-card">
+            <div class="month-header">
+                <span class="month-num">Months 8-9</span>
+                <span class="focus-area">IaC & GitOps Automation</span>
+            </div>
+            <div class="details">
+                Terraform is the industry standard. Learn to deploy a VPC and EC2 using code. Move to <b>ArgoCD</b> 
+                to implement GitOps—deploying apps automatically from GitHub to K8s.
+            </div>
+            <div class="resource-section">
+                <span class="resource-title">Clickable Learning Links:</span>
+                <div class="link-grid">
+                    <a href="https://developer.hashicorp.com/terraform/tutorials">➜ Terraform Official Tutorials</a>
+                    <a href="https://www.terraform.io/intro">➜ Terraform Introduction</a>
+                    <a href="https://argoproj.github.io/argo-cd/getting_started/">➜ ArgoCD Getting Started</a>
+                    <a href="https://github.com/features/actions">➜ GitHub Actions Guide</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- MONTH 10-11 -->
+        <div class="month-card">
+            <div class="month-header">
+                <span class="month-num">Months 10-11</span>
+                <span class="focus-area">AI, Observability & Projects</span>
+            </div>
+            <div class="details">
+                Monitoring with Prometheus/Grafana. <b>2026 Focus:</b> AWS Bedrock for AI infrastructure. 
+                Complete the "Cloud Resume Challenge" to build a full project for your portfolio.
+            </div>
+            <div class="resource-section">
+                <span class="resource-title">Clickable Learning Links:</span>
+                <div class="link-grid">
+                    <a href="https://cloudresumechallenge.dev/docs/the-challenge/aws/">➜ The Cloud Resume Challenge</a>
+                    <a href="https://grafana.com/tutorials/">➜ Grafana Fundamentals</a>
+                    <a href="https://aws.amazon.com/bedrock/">➜ AWS Bedrock (AI Support)</a>
+                    <a href="https://prometheus.io/docs/introduction/overview/">➜ Prometheus Overview</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- MONTH 12 -->
+        <div class="month-card">
+            <div class="month-header">
+                <span class="month-num">Month 12</span>
+                <span class="focus-area">Job Hunt & Interview Prep</span>
+            </div>
+            <div class="details">
+                Refine your LinkedIn, clean up your GitHub, and practice technical interviews. Focus on 
+                behavioral questions like "Tell me about a time a server went down."
+            </div>
+            <div class="resource-section">
+                <span class="resource-title">Clickable Learning Links:</span>
+                <div class="link-grid">
+                    <a href="https://roadmap.sh/devops">➜ DevOps Roadmap (Visual)</a>
+                    <a href="https://github.com/reiver/it-interview-questions">➜ IT Interview Questions</a>
+                    <a href="https://www.careercup.com/">➜ CareerCup Interview Prep</a>
+                    <a href="https://www.levels.fyi/">➜ Salary & Market Research</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
