@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse Click Counter</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        input {
+            padding: 10px;
+            font-size: 16px;
+            margin-bottom: 10px;
+            border: 2px solid #ccc;
+            border-radius: 5px;
+            width: 200px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        #startTimer {
+            background-color: #4CAF50;
+            color: white;
+        }
+        #startTimer:hover {
+            background-color: #45a049;
+        }
+        #clickButton {
+            font-size: 24px;
+            padding: 30px 50px;
+            background-color: #2196F3;
+            color: white;
+            margin: 20px 0;
+        }
+        #clickButton:hover:not(:disabled) {
+            background-color: #0b7dda;
+        }
+        #clickButton:disabled {
+            background-color: #ccc;
+            cursor: not-allowed;
+        }
+        p {
+            font-size: 18px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Click Counter</h1>
+    <input type="number" id="timeInput" placeholder="Enter time in seconds" min="1">
+    <button id="startTimer">Start Timer</button>
+    <p>Time left: <span id="timeLeft">0</span> seconds</p>
+    <button id="clickButton">Click me!</button>
+    <p>Clicks: <span id="clickCount">0</span></p>
+
+    <script>
+        let count = 0;
+        let timerInterval;
+        const button = document.getElementById('clickButton');
+        const countDisplay = document.getElementById('clickCount');
+        const startTimerButton = document.getElementById('startTimer');
+        const timeInput = document.getElementById('timeInput');
+        const timeLeftDisplay = document.getElementById('timeLeft');
+
+        button.disabled = true; // Initially disabled
+
+        startTimerButton.addEventListener('click', function() {
+            const time = parseInt(timeInput.value);
+            if (isNaN(time) || time <= 0) {
+                alert('Please enter a valid time in seconds.');
+                return;
+            }
+            count = 0;
+            countDisplay.textContent = count;
+            let timeLeft = time;
+            timeLeftDisplay.textContent = timeLeft;
+            button.disabled = false;
+
+            timerInterval = setInterval(function() {
+                timeLeft--;
+                timeLeftDisplay.textContent = timeLeft;
+                if (timeLeft <= 0) {
+                    clearInterval(timerInterval);
+                    button.disabled = true;
+                }
+            }, 1000);
+        });
+
+        button.addEventListener('click', function() {
+            if (!button.disabled) {
+                count++;
+                countDisplay.textContent = count;
+            }
+        });
+    </script>
+</body>
+</html>
